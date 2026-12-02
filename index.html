@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dec's Furniture | Timeless Furniture for Modern Homes</title>
+    <meta name="description" content="Beautiful furniture that makes every room feel like home">
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+ <header class="site-header">
+    <div class="container nav">
+    <a href="index.html" class="logo" aria-label="Dec's Furniture home">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-copy">
+            <span class="brand-name">Dec's</span>
+            <span class="brand-tagline">Furniture &amp; Living</span>
+        </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+    </nav>
+    <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+    </button>
+    </div>
+ </header> 
+ <main>
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <p class="eyebrow">New furniture collection</p>
+                <h1>Furniture that makes a house feel like a home</h1>
+                <p class="lead">Quality furniture for every room,made from durable materials and finished by skilled craftsmen</p>
+                <div class="hero-actions">
+                    <a href="shop.html" class="btn">Shop the collection</a>
+                    <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+                </div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="blob b1"></div>
+                <div class="blob b2"></div>
+                <div class="blob b3"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="perks">
+        <div class="container perks-grid">
+            <div><strong>Free shipping</strong>,<span>On orders over $75</span>
+            </div>
+            <div><strong>30-day returns</strong><span>No questions asked</span>
+            </div>
+            <div><strong>Made to last</strong><span>Authentic, durable materials</span></div>
+        </div>
+    </section>
+
+    <section class="section" id="featured">
+        <div class="container">
+            <div class="section-head">
+                <h2>Bestsellers</h2>
+                <a href="shop.html" class="link">View all</a>
+            </div>
+            <div class="grid" id="featured-grid"></div>
+        </div>
+    </section>
+
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-head">
+                <h2>Shop by room</h2>
+            </div>
+            <div class="category-grid" id="category-grid"></div>
+        </div>
+    </section>
+    <section class="section" id="about">
+        <div class="container about">
+            <h2>About us</h2>
+            <p>Dec's Furniture started in a small workshop with one idea: the furniture you live with every day should be comfortable, beautiful, and built to last. We work with skilled craftsmen and use quality materials like solid wood, steel, and natural fabrics to bring you pieces that make every home feel complete.</p>
+        </div>
+    </section>
+</main>
+
+ <footer class="site-footer">
+    <div class="container">
+        <p>&copy;<span id="year"></span> Kpoga's furniture.All rights reserved.</p>
+    </div>
+ </footer>
+ <aside class="cart-drawer" data-cart hidden>
+    <button class="cart-backdrop" type="button" data-cart-close aria-label="Close cart"></button>
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-label="Shopping cart">
+        <div class="cart-header">
+            <h2>Your cart</h2>
+            <button class="icon-btn" type="button" data-cart-close aria-label="Close cart">&times;</button>
+        </div>
+        <div data-cart-items></div>
+        <div class="cart-footer">
+            <strong>Total: <span data-cart-total>$0</span></strong>
+        </div>
+    </div>
+ </aside>
+ <script src="products.js"></script>
+ <script src="script.js"></script>
+</body>
+</html>

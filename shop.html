@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse furniture at Dec's Furniture">
+    <title>Shop | Dec's Furniture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="logo" aria-label="Dec's Furniture home">
+                <span class="brand-mark" aria-hidden="true">D</span>
+                <span class="brand-copy">
+                    <span class="brand-name">Dec's</span>
+                    <span class="brand-tagline">Furniture &amp; Living</span>
+                </span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html" aria-current="page">Shop</a>
+                <a href="index.html#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+                Cart <span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="page-head">
+            <div class="container">
+                <p class="eyebrow">Furniture collection</p>
+                <h1>Shop furniture</h1>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="grid" id="shop-grid"></div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Kpoga's Furniture. All rights reserved.</p>
+        </div>
+    </footer>
+    <aside class="cart-drawer" data-cart hidden>
+        <button class="cart-backdrop" type="button" data-cart-close aria-label="Close cart"></button>
+        <div class="cart-panel" role="dialog" aria-modal="true" aria-label="Shopping cart">
+            <div class="cart-header">
+                <h2>Your cart</h2>
+                <button class="icon-btn" type="button" data-cart-close aria-label="Close cart">&times;</button>
+            </div>
+            <div data-cart-items></div>
+            <div class="cart-footer">
+                <strong>Total: <span data-cart-total>$0</span></strong>
+            </div>
+        </div>
+    </aside>
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
